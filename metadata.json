@@ -50,5 +50,18 @@
         "created_at": "2026-12-20T11:33:44.415Z",
         "updated_at": "2026-12-20T11:33:44.415Z",
         "type": "plugin"
+    },
+    {
+        "id": "FeZaavC6ej-mJyLNaFw1_1ruAhBiSRva",
+        "plugin": "table-extended",
+        "language": "zh-cn",
+        "version": "1.6.1",
+        "supported_versions": "1.6.1",
+        "title": "Table Extended",
+        "description": "Table Extended Localization & Tweaks",
+        "hash": "17302bc217302bc217302bc217302bc2",
+        "created_at": "2026-12-20T11:34:42.529Z",
+        "updated_at": "2026-12-20T11:34:42.529Z",
+        "type": "plugin"
     }
 ]
