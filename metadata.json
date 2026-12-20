@@ -11,5 +11,18 @@
         "created_at": "2026-12-20T11:30:53.343Z",
         "updated_at": "2026-12-20T11:30:53.343Z",
         "type": "plugin"
+    },
+    {
+        "id": "ww_2E03BHfhnGYog7q6zx-5wc6aHkVIF",
+        "plugin": "copilot",
+        "language": "zh-cn",
+        "version": "4.2.0",
+        "supported_versions": "4.2.0",
+        "title": "Copilot",
+        "description": "Copilot Localization & Tweaks",
+        "hash": "29fdb34729fdb34729fdb34729fdb347",
+        "created_at": "2026-12-20T11:31:20.098Z",
+        "updated_at": "2026-12-20T11:31:20.098Z",
+        "type": "plugin"
     }
 ]
