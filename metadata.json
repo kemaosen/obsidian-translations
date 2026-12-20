@@ -37,5 +37,18 @@
         "created_at": "2026-12-20T11:31:43.860Z",
         "updated_at": "2026-12-20T11:31:43.860Z",
         "type": "plugin"
+    },
+    {
+        "id": "4Mthqz1SAXsThjzaUZTt6AeNyjY8_7L7",
+        "plugin": "remember-cursor-position",
+        "language": "zh-cn",
+        "version": "1.0.18",
+        "supported_versions": "1.0.18",
+        "title": "Remember cursor position",
+        "description": "Remember cursor position Localization & Tweaks",
+        "hash": "40c8798a40c8798a40c8798a40c8798a",
+        "created_at": "2026-12-20T11:33:44.415Z",
+        "updated_at": "2026-12-20T11:33:44.415Z",
+        "type": "plugin"
     }
 ]
