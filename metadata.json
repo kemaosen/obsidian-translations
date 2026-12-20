@@ -63,5 +63,18 @@
         "created_at": "2026-12-20T11:34:42.529Z",
         "updated_at": "2026-12-20T11:34:42.529Z",
         "type": "plugin"
+    },
+    {
+        "id": "-LWqtydXZlNIw3E3E93a5sBKEYuxTxhz",
+        "plugin": "copy-url-in-preview",
+        "language": "zh-cn",
+        "version": "1.14.0",
+        "supported_versions": "1.14.0",
+        "title": "Image Context Menus",
+        "description": "Image Context Menus Localization & Tweaks",
+        "hash": "2a62d9e32a62d9e32a62d9e32a62d9e3",
+        "created_at": "2026-12-20T11:44:43.060Z",
+        "updated_at": "2026-12-20T11:44:43.060Z",
+        "type": "plugin"
     }
 ]
