@@ -1,0 +1,140 @@
+{
+    "schemaVersion": 1,
+    "metadata": {
+        "plugin": "table-extended",
+        "version": "1.0.0",
+        "title": "Table Extended",
+        "description": "Table Extended Localization & Tweaks",
+        "language": "zh-cn",
+        "supportedVersions": "1.6.1",
+        "author": "kms"
+    },
+    "dict": {
+        "main.js": {
+            "ast": [
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "Use extended syntax on all native tables",
+                    "target": "在所有原生表格上使用扩展语法"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "Some table features may be broken, if found any, please open new issue in ",
+                    "target": "部分表格功能可能无法正常工作，如发现任何问题，请在 "
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "Reload obsidian to take effect",
+                    "target": "重新加载 Obsidian 以生效"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "If PDF export is broken with this option enabled, disable this feature and open new issue in ",
+                    "target": "如果启用此选项后 PDF 导出出现问题，请禁用此功能，并在 "
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "br",
+                    "target": "br"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "error",
+                    "source": "overflow",
+                    "target": "overflow"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "log",
+                    "source": "loading table-extended",
+                    "target": "正在加载 table-extended"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "log",
+                    "source": "unloading table-extended",
+                    "target": "正在卸载 table-extended"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Expermental: Extended Native Table Syntax",
+                    "target": "实验性：扩展原生表格语法"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Expermental: Export to PDF support",
+                    "target": "实验性：支持导出为 PDF"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "failed to get Markdown text, escaping...",
+                    "target": "获取 Markdown 文本失败，正在转义..."
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "here",
+                    "target": "这里"
+                }
+            ],
+            "regex": [
+                {
+                    "source": "setName(\"Expermental: Extended Native Table Syntax\")",
+                    "target": "setName(\"Expermental: Extended Native Table Syntax\")"
+                },
+                {
+                    "source": "appendText(\"Use extended syntax on all native tables\")",
+                    "target": "appendText(\"Use extended syntax on all native tables\")"
+                },
+                {
+                    "source": "appendText(\"Some table features may be broken, if found any, please open new issue in \")",
+                    "target": "appendText(\"Some table features may be broken, if found any, please open new issue in \")"
+                },
+                {
+                    "source": "setName(\"Expermental: Export to PDF support\")",
+                    "target": "setName(\"Expermental: Export to PDF support\")"
+                },
+                {
+                    "source": "appendText(\"Reload obsidian to take effect\")",
+                    "target": "appendText(\"Reload obsidian to take effect\")"
+                },
+                {
+                    "source": "appendText(\"If PDF export is broken with this option enabled, disable this feature and open new issue in \")",
+                    "target": "appendText(\"If PDF export is broken with this option enabled, disable this feature and open new issue in \")"
+                },
+                {
+                    "source": "log(\"loading table-extended\")",
+                    "target": "log(\"loading table-extended\")"
+                },
+                {
+                    "source": "log(\"unloading table-extended\")",
+                    "target": "log(\"unloading table-extended\")"
+                },
+                {
+                    "source": "name = ''",
+                    "target": "name = ''"
+                },
+                {
+                    "source": "name     = '[a-zA-Z_:][a-zA-Z0-9:._-]*'",
+                    "target": "name     = '[a-zA-Z_:][a-zA-Z0-9:._-]*'"
+                },
+                {
+                    "source": "name =\n\n    '[\\\\-;:&=\\\\+\\\\$,\\\\.a-zA-Z0-9_][\\\\-;:&=\\\\+\\\\$,\\\\\"\\\\.a-zA-Z0-9_]*'",
+                    "target": "name =\n\n    '[\\\\-;:&=\\\\+\\\\$,\\\\.a-zA-Z0-9_][\\\\-;:&=\\\\+\\\\$,\\\\\"\\\\.a-zA-Z0-9_]*'"
+                },
+                {
+                    "source": "text: \"here\"",
+                    "target": "text: \"here\""
+                }
+            ]
+        }
+    }
+}
