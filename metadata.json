@@ -1,1 +1,15 @@
-[]
+[
+    {
+        "id": "FNOm4wjROD8iaSuIuXMxfcWEOoaMNON_",
+        "plugin": "obsidian-annotator",
+        "language": "zh-cn",
+        "version": "0.3.10",
+        "supported_versions": "0.3.10",
+        "title": "Annotator",
+        "description": "Annotator Localization & Tweaks",
+        "hash": "6befa57c6befa57c6befa57c6befa57c",
+        "created_at": "2026-12-20T11:30:53.343Z",
+        "updated_at": "2026-12-20T11:30:53.343Z",
+        "type": "plugin"
+    }
+]
