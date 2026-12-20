@@ -1,0 +1,90 @@
+{
+    "schemaVersion": 1,
+    "metadata": {
+        "plugin": "copy-url-in-preview",
+        "version": "1.0.0",
+        "title": "Image Context Menus",
+        "description": "Image Context Menus Localization & Tweaks",
+        "language": "zh-cn",
+        "supportedVersions": "1.14.0",
+        "author": ""
+    },
+    "dict": {
+        "main.js": {
+            "ast": [
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "Failed copying image with original mimetype, using PNG fallback - ",
+                    "target": "复制图片时使用原始 mimetype 失败，使用 PNG 作为后备 - "
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "Failed copying image with PNG mimetype - ",
+                    "target": "复制图片时使用 PNG mimetype 失败 - "
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "Failed to fetch image - ",
+                    "target": "获取图片失败 - "
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "You might want to disable this if you use a plugin for replacing default Obsidian file navigation.\nThis plugin supports File Tree Alternative by displaying a reveal menu item for it if installed.",
+                    "target": "如果你使用插件替换 Obsidian 默认的文件导航，你可能想禁用此项。\n此插件支持 File Tree Alternative，若已安装，会为其显示一个“在导航中显示”菜单项。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "The regular context menu sometimes duplicates the context menu on the canvas, so it's disabled there by default.\nThere is a separate context menu for images directly on the canvas, but if that's not enough (for example for images in notes on canvas), you can enable the regular context menu here too.",
+                    "target": "常规上下文菜单有时会与画布上的上下文菜单重复，因此默认在画布上禁用。\n画布上直接有单独的图片上下文菜单，但如果这还不够（例如画布笔记中的图片），你也可以在这里启用常规上下文菜单。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Middle mouse click on image link to open in new tab",
+                    "target": "中键点击图片链接在新标签页中打开"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Reveal file in navigation menu item",
+                    "target": "在导航中显示文件菜单项"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Enable regular context menu on canvas",
+                    "target": "在画布上启用常规上下文菜单"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "title",
+                    "source": "Reveal in File Tree Alternative",
+                    "target": "在 File Tree Alternative 中显示"
+                }
+            ],
+            "regex": [
+                {
+                    "source": "Notice(`No handler for ${i.protocol} protocol`)",
+                    "target": "Notice(`No handler for ${i.protocol} protocol`)"
+                },
+                {
+                    "source": "name:\"Middle mouse click on image link to open in new tab\"",
+                    "target": "name:\"Middle mouse click on image link to open in new tab\""
+                },
+                {
+                    "source": "name:\"Reveal file in navigation menu item\"",
+                    "target": "name:\"Reveal file in navigation menu item\""
+                },
+                {
+                    "source": "name:\"Enable regular context menu on canvas\"",
+                    "target": "name:\"Enable regular context menu on canvas\""
+                }
+            ]
+        }
+    }
+}
