@@ -1,0 +1,408 @@
+{
+    "schemaVersion": 1,
+    "metadata": {
+        "plugin": "remember-cursor-position",
+        "version": "1.0.0",
+        "title": "Remember cursor position",
+        "description": "Remember cursor position Localization & Tweaks",
+        "language": "zh-cn",
+        "supportedVersions": "1.0.18",
+        "author": "kms"
+    },
+    "dict": {
+        "main.js": {
+            "ast": [
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "default",
+                    "target": "default"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "Default (do nothing)",
+                    "target": "默认（不执行任何操作）"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "Before footnotes",
+                    "target": "脚注之前"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "end",
+                    "target": "end"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "End",
+                    "target": "末尾"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "beginning",
+                    "target": "beginning"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "Beginning",
+                    "target": "开头"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "Never",
+                    "target": "从不"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "1 year",
+                    "target": "1 年"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "90 days",
+                    "target": "90 天"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "60 days",
+                    "target": "60 天"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "30 days",
+                    "target": "30 天"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "addOption",
+                    "source": "None",
+                    "target": "无"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "button",
+                    "target": "button"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setButtonText",
+                    "source": "Cancel",
+                    "target": "取消"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setButtonText",
+                    "source": "Add",
+                    "target": "添加"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setButtonText",
+                    "source": "Add exclusion",
+                    "target": "添加排除项"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setButtonText",
+                    "source": "Prune now",
+                    "target": "立即清理"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setButtonText",
+                    "source": "Forget all",
+                    "target": "全部忘记"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "When no saved position exists for a file, jump to this position. \"Default\" means do nothing.",
+                    "target": "当文件没有保存的位置时，跳转到此位置。“默认”表示不执行任何操作。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Save positions to this file",
+                    "target": "保存位置到此文件"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "This plugin shouldn't scroll if you used a link to the note header like [link](note.md#header). If it did, then increase the delay until everything works. If you are not using links to page sections, set the delay to zero (slider to the left). Slider values: 0-300 ms (default value: 100 ms).",
+                    "target": "如果你使用了类似 [link](note.md#header) 的链接到笔记标题，此插件不应滚动。如果确实发生了滚动，请增加延迟直到一切正常。如果你不使用指向页面章节的链接，请将延迟设为零（滑块拉到最左边）。滑块值：0-300 毫秒（默认值：100 毫秒）。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Useful for multi-device users. If you don't want to wait until closing Obsidian to the cursor position been saved.",
+                    "target": "对多设备用户很有用。如果你不想等到关闭 Obsidian 时才保存光标位置。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "On startup, remove saved positions for files that have not been visited within the selected period.",
+                    "target": "启动时，移除在所选时间段内未访问过的文件的已保存位置。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "On startup, if the number of saved positions exceeds this limit, the oldest entries are removed. Most-recently visited files are kept. \"None\" means no maximum limit.",
+                    "target": "启动时，如果保存的位置数量超过此限制，则移除最旧的条目。保留最近访问的文件。“无”表示没有最大限制。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Remove every saved cursor position from the database. This cannot be undone.",
+                    "target": "从数据库中移除所有已保存的光标位置。此操作无法撤销。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Default cursor position",
+                    "target": "默认光标位置"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Skip restoring position when opening from a search result",
+                    "target": "从搜索结果打开时跳过恢复位置"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Restore position when loading a workspace",
+                    "target": "加载工作区时恢复位置"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Data file name",
+                    "target": "数据文件名"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Delay after opening a new note",
+                    "target": "打开新笔记后的延迟"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Delay between saving the cursor position to file",
+                    "target": "保存光标位置到文件的间隔延迟"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Excluded files and folders",
+                    "target": "排除的文件和文件夹"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Remove entries for deleted or missing files",
+                    "target": "移除已删除或缺失文件的条目"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Remove entries older than",
+                    "target": "移除早于以下时间的条目"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Maximum number of entries to keep",
+                    "target": "保留的最大条目数"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Apply pruning rules",
+                    "target": "应用修剪规则"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Forget all saved positions",
+                    "target": "忘记所有已保存的位置"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "aria-label",
+                    "source": "Remove exclusion",
+                    "target": "移除排除项"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Add exclusion",
+                    "target": "添加排除项"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Select a file or folder from the vault, or type a path or glob pattern. Patterns ending with \"/\" match a folder and everything inside it.",
+                    "target": "从库中选择一个文件或文件夹，或输入路径或 glob 模式。以 \"/\" 结尾的模式匹配一个文件夹及其内部的所有内容。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "No excluded files or folders.",
+                    "target": "没有排除的文件或文件夹。"
+                }
+            ],
+            "regex": [
+                {
+                    "source": "setPlaceholder('e.g. dashboards/ or **/templates/*.md')",
+                    "target": "setPlaceholder('e.g. dashboards/ or **/templates/*.md')"
+                },
+                {
+                    "source": "setName('Default cursor position')",
+                    "target": "setName('Default cursor position')"
+                },
+                {
+                    "source": "setDesc('When no saved position exists for a file, jump to this position. \"Default\" means do nothing.')",
+                    "target": "setDesc('When no saved position exists for a file, jump to this position. \"Default\" means do nothing.')"
+                },
+                {
+                    "source": "setName('Skip restoring position when opening from a search result')",
+                    "target": "setName('Skip restoring position when opening from a search result')"
+                },
+                {
+                    "source": "setDesc('When enabled, opening a note from a search result jumps to the match instead of the saved cursor position. ' +\n            'When disabled, the saved position is restored as usual.')",
+                    "target": "setDesc('When enabled, opening a note from a search result jumps to the match instead of the saved cursor position. ' +\n            'When disabled, the saved position is restored as usual.')"
+                },
+                {
+                    "source": "setName('Restore position when loading a workspace')",
+                    "target": "setName('Restore position when loading a workspace')"
+                },
+                {
+                    "source": "setDesc('When enabled, notes opened by loading a workspace (Workspaces core plugin) restore their saved position, ' +\n            'or the configured default position when no position is saved. When disabled, they open at the top.')",
+                    "target": "setDesc('When enabled, notes opened by loading a workspace (Workspaces core plugin) restore their saved position, ' +\n            'or the configured default position when no position is saved. When disabled, they open at the top.')"
+                },
+                {
+                    "source": "setName('Data file name')",
+                    "target": "setName('Data file name')"
+                },
+                {
+                    "source": "setDesc('Save positions to this file')",
+                    "target": "setDesc('Save positions to this file')"
+                },
+                {
+                    "source": "setPlaceholder('Example: cursor-positions.json')",
+                    "target": "setPlaceholder('Example: cursor-positions.json')"
+                },
+                {
+                    "source": "setName('Delay after opening a new note')",
+                    "target": "setName('Delay after opening a new note')"
+                },
+                {
+                    "source": "setName('Delay between saving the cursor position to file')",
+                    "target": "setName('Delay between saving the cursor position to file')"
+                },
+                {
+                    "source": "setDesc(\"Useful for multi-device users. If you don't want to wait until closing Obsidian to the cursor position been saved.\")",
+                    "target": "setDesc(\"Useful for multi-device users. If you don't want to wait until closing Obsidian to the cursor position been saved.\")"
+                },
+                {
+                    "source": "setName('Excluded files and folders')",
+                    "target": "setName('Excluded files and folders')"
+                },
+                {
+                    "source": "setDesc('Files and folders matching these paths or glob patterns are never saved or restored. ' +\n                'Patterns ending with \"/\" match a folder and everything inside it. ' +\n                'Examples: \"dashboard.md\", \"dashboards/\", \"**/templates/*.md\".')",
+                    "target": "setDesc('Files and folders matching these paths or glob patterns are never saved or restored. ' +\n                'Patterns ending with \"/\" match a folder and everything inside it. ' +\n                'Examples: \"dashboard.md\", \"dashboards/\", \"**/templates/*.md\".')"
+                },
+                {
+                    "source": "setButtonText('Add exclusion')",
+                    "target": "setButtonText('Add exclusion')"
+                },
+                {
+                    "source": "setName('Remove entries for deleted or missing files')",
+                    "target": "setName('Remove entries for deleted or missing files')"
+                },
+                {
+                    "source": "setDesc('On startup, remove saved positions for files that no longer exist in the vault. ' +\n            'Disable this if you use junctions, removable drives, or other setups where files may be temporarily unavailable.')",
+                    "target": "setDesc('On startup, remove saved positions for files that no longer exist in the vault. ' +\n            'Disable this if you use junctions, removable drives, or other setups where files may be temporarily unavailable.')"
+                },
+                {
+                    "source": "setName('Remove entries older than')",
+                    "target": "setName('Remove entries older than')"
+                },
+                {
+                    "source": "setDesc('On startup, remove saved positions for files that have not been visited within the selected period.')",
+                    "target": "setDesc('On startup, remove saved positions for files that have not been visited within the selected period.')"
+                },
+                {
+                    "source": "setName('Maximum number of entries to keep')",
+                    "target": "setName('Maximum number of entries to keep')"
+                },
+                {
+                    "source": "setDesc('On startup, if the number of saved positions exceeds this limit, the oldest entries are removed. Most-recently visited files are kept. \"None\" means no maximum limit.')",
+                    "target": "setDesc('On startup, if the number of saved positions exceeds this limit, the oldest entries are removed. Most-recently visited files are kept. \"None\" means no maximum limit.')"
+                },
+                {
+                    "source": "setName('Apply pruning rules')",
+                    "target": "setName('Apply pruning rules')"
+                },
+                {
+                    "source": "setDesc(`Currently tracking ${entryCount} ${entryCount === 1 ? 'entry' : 'entries'}. Pruning runs automatically on next reload; use this to apply immediately.`)",
+                    "target": "setDesc(`Currently tracking ${entryCount} ${entryCount === 1 ? 'entry' : 'entries'}. Pruning runs automatically on next reload; use this to apply immediately.`)"
+                },
+                {
+                    "source": "setButtonText('Prune now')",
+                    "target": "setButtonText('Prune now')"
+                },
+                {
+                    "source": "setName('Forget all saved positions')",
+                    "target": "setName('Forget all saved positions')"
+                },
+                {
+                    "source": "setDesc('Remove every saved cursor position from the database. This cannot be undone.')",
+                    "target": "setDesc('Remove every saved cursor position from the database. This cannot be undone.')"
+                },
+                {
+                    "source": "setButtonText('Forget all')",
+                    "target": "setButtonText('Forget all')"
+                },
+                {
+                    "source": "Notice(`Remember cursor position: forgot ${count} saved ${count === 1 ? 'position' : 'positions'}.`)",
+                    "target": "Notice(`Remember cursor position: forgot ${count} saved ${count === 1 ? 'position' : 'positions'}.`)"
+                },
+                {
+                    "source": "name = \"SuppressedError\"",
+                    "target": "name = \"SuppressedError\""
+                },
+                {
+                    "source": "text: 'Add exclusion'",
+                    "target": "text: 'Add exclusion'"
+                },
+                {
+                    "source": "text: 'Select a file or folder from the vault, or type a path or glob pattern. Patterns ending with \"/\" match a folder and everything inside it.'",
+                    "target": "text: 'Select a file or folder from the vault, or type a path or glob pattern. Patterns ending with \"/\" match a folder and everything inside it.'"
+                },
+                {
+                    "source": "text: 'No excluded files or folders.'",
+                    "target": "text: 'No excluded files or folders.'"
+                },
+                {
+                    "source": "text: '×'",
+                    "target": "text: '×'"
+                }
+            ]
+        }
+    }
+}
